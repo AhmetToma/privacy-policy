@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Setup guide: Faravo</title>
+  <meta name="description" content="Set up Faravo: install the free Mac companion, allow Screen Recording and Accessibility, pair your iPhone with a QR code, and use it from anywhere with Tailscale.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101214" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="canonical" href="https://ahmettoma.github.io/privacy-policy/faravo/setup.html">
+  <link rel="alternate" hreflang="en" href="https://ahmettoma.github.io/privacy-policy/faravo/setup.html">
+  <link rel="alternate" hreflang="ar" href="https://ahmettoma.github.io/privacy-policy/faravo/ar/setup.html">
+  <link rel="alternate" hreflang="tr" href="https://ahmettoma.github.io/privacy-policy/faravo/tr/setup.html">
+  <link rel="alternate" hreflang="x-default" href="https://ahmettoma.github.io/privacy-policy/faravo/setup.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect class="mark-bg" width="32" height="32" rx="8"/><rect class="mark-line" x="6" y="8" width="20" height="13" rx="2" fill="none" stroke-width="2"/><path class="mark-line" d="M12 25h8" stroke-width="2" stroke-linecap="round"/><path class="mark-fill" d="M15 12l6 3-2.6.9L17 18.5z"/></svg>
+      Faravo
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="setup.html" aria-current="page">Setup</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </nav>
+    <nav class="lang-switch" aria-label="Language">
+      <ul>
+        <li><a href="setup.html" lang="en" hreflang="en" aria-current="true">English</a></li>
+        <li><a href="ar/setup.html" lang="ar" hreflang="ar">العربية</a></li>
+        <li><a href="tr/setup.html" lang="tr" hreflang="tr">Türkçe</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="page-head">
+    <h1>Setup guide</h1>
+    <p>About two minutes on the same Wi-Fi, and a few more to use it from anywhere.</p>
+    <nav class="toc" aria-label="On this page">
+      <strong>On this page</strong>
+      <ol>
+        <li><a href="#mac">Install the Mac companion</a></li>
+        <li><a href="#iphone">Install the iPhone app and pair</a></li>
+        <li><a href="#remote">Use it from anywhere with Tailscale</a></li>
+        <li><a href="#troubleshooting">Troubleshooting</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <div class="prose">
+    <section id="mac" aria-labelledby="mac-title">
+      <h2 id="mac-title">1. Install the Mac companion</h2>
+      <p>The companion is a small, free menu bar app. It needs macOS 13 Ventura or later.</p>
+      <ol class="steps">
+        <li><strong>Download it.</strong> Get the disk image from <a href="https://ahmettoma.github.io/privacy-policy/faravo/download/Faravo.dmg">the download page</a>, open it, and drag Faravo into your Applications folder.</li>
+        <li><strong>Open it.</strong> Faravo lives in the menu bar at the top of the screen. It has no Dock icon. The first time, a "Set Up Faravo" window opens.</li>
+        <li><strong>Allow Screen Recording.</strong> Click <em>Allow…</em> next to Screen Recording and turn on Faravo in System Settings. This lets your iPhone see the screen and hear the Mac's sound. On macOS 15 and later the list is called "Screen &amp; System Audio Recording". macOS may ask you to quit and reopen the app: choose <em>Quit &amp; Reopen</em>.</li>
+        <li><strong>Allow Accessibility.</strong> Click <em>Allow…</em> next to Accessibility and turn on Faravo. This lets your iPhone move the pointer, click and type.</li>
+        <li><strong>Allow local network access</strong> if macOS asks, so your iPhone can find the Mac.</li>
+      </ol>
+      <p class="note">These permissions only let your own paired iPhone see and control the Mac. Nothing is sent to us or to any server.</p>
+    </section>
+
+    <section id="iphone" aria-labelledby="iphone-title">
+      <h2 id="iphone-title">2. Install the iPhone app and pair</h2>
+      <p>Works on iPhone and iPad with iOS 17 or later.</p>
+      <ol class="steps">
+        <li><strong>Install Faravo</strong> from <a href="https://apps.apple.com/app/id6839948013">the App Store</a>.</li>
+        <li><strong>Show the code on the Mac.</strong> Click the Faravo icon in the menu bar and choose <em>Pair iPhone…</em>. A QR code appears. It works once and expires after 10 minutes or when you close the window.</li>
+        <li><strong>Scan it.</strong> On the iPhone, open Faravo, tap <em>Add Mac</em> and point the camera at the code. Allow the camera, and allow Local Network when iOS asks.</li>
+        <li><strong>Confirm.</strong> Tap <em>Pair</em>. The Mac is saved and appears in your list. Tap it to connect.</li>
+      </ol>
+      <p class="note">No camera handy? On the Mac, click <em>Copy Pairing Link</em>, send the link to your iPhone (with AirDrop or Notes, for example), then paste it on the Add Mac screen.</p>
+      <p>To pair more Macs, repeat these steps on each one. To remove a phone, open the Mac's menu and choose <em>Forget</em> next to it.</p>
+    </section>
+
+    <section id="remote" aria-labelledby="remote-title">
+      <h2 id="remote-title">3. Use it from anywhere with Tailscale</h2>
+      <p>On the same Wi-Fi, the app finds your Mac by itself. To reach it from another network, use <a href="https://tailscale.com/download">Tailscale</a>, a free app that puts your devices on a private network of their own. There is no port forwarding and nothing to change on your router.</p>
+      <ol class="steps">
+        <li><strong>Install Tailscale on the Mac and on the iPhone.</strong></li>
+        <li><strong>Sign in to the same tailnet on both,</strong> using the same Tailscale account.</li>
+        <li><strong>Find the Mac's Tailscale address.</strong> In the Tailscale menu on the Mac, note its address, which starts with <code>100.</code>, or its MagicDNS name, such as <code>my-mac.example.ts.net</code>.</li>
+        <li><strong>Add the Mac in Faravo</strong> by that 100.x address or MagicDNS name.</li>
+      </ol>
+      <p class="note">Tip: if Tailscale is already running on the Mac when you pair, the pairing code includes the Mac's Tailscale address, so the saved Mac works away from home with no extra step.</p>
+      <p>Your connection stays end-to-end encrypted by Faravo itself, on top of Tailscale's own encryption. While you're connected the Mac stays awake. To reach it after it has gone to sleep, see <a href="#wake">Waking the Mac</a>.</p>
+    </section>
+
+    <section id="troubleshooting" aria-labelledby="trouble-title">
+      <h2 id="trouble-title">4. Troubleshooting</h2>
+
+      <details id="local-network">
+        <summary>The iPhone can't find my Mac</summary>
+        <ul>
+          <li>Turn on Local Network for Faravo: open the iPhone's <em>Settings</em>, then <em>Privacy &amp; Security</em>, <em>Local Network</em>. If the app says "Can't search the local network", this is why.</li>
+          <li>Make sure both devices are on the same Wi-Fi network. Guest networks, and networks with "client isolation" (common in hotels and offices), stop devices from seeing each other. Use Tailscale there.</li>
+          <li>Make sure Faravo is running on the Mac: its icon should be in the menu bar. To start it with the Mac, add it in <em>System Settings</em>, <em>General</em>, <em>Login Items</em>.</li>
+          <li>A VPN app other than Tailscale can block local traffic. Turn it off and try again.</li>
+        </ul>
+      </details>
+
+      <details id="firewall">
+        <summary>The Mac shows up but won't connect (firewall)</summary>
+        <ul>
+          <li>Open <em>System Settings</em>, then <em>Network</em>, <em>Firewall</em>. If the firewall is on, click <em>Options…</em> and make sure Faravo is set to "Allow incoming connections", and that "Block all incoming connections" is off.</li>
+          <li>Faravo uses port 47470 for TCP and UDP when it is free. If you use another firewall app, allow Faravo both ways.</li>
+        </ul>
+      </details>
+
+      <details id="permissions">
+        <summary>The screen is black, or clicks and typing stopped working after an update</summary>
+        <p>macOS sometimes resets Screen Recording or Accessibility after a macOS or app update, even though the switch still looks on.</p>
+        <ol>
+          <li>Open <em>System Settings</em>, then <em>Privacy &amp; Security</em>.</li>
+          <li>In <em>Screen &amp; System Audio Recording</em> (or <em>Screen Recording</em> on macOS 13 and 14), select Faravo and remove it with the minus button. Do the same in <em>Accessibility</em>.</li>
+          <li>Quit Faravo from its menu and open it again. Allow both permissions when it asks.</li>
+        </ol>
+      </details>
+
+      <details id="wake">
+        <summary>Waking the Mac (Wake-on-LAN) doesn't work</summary>
+        <ul>
+          <li>Waking only works on the same local network as the Mac. Over Tailscale, a sleeping Mac is offline and can't be reached.</li>
+          <li>Turn on <em>Wake for network access</em> on the Mac: <em>System Settings</em>, then <em>Energy</em> (or <em>Battery</em>, <em>Options</em> on a laptop).</li>
+          <li>Wired Ethernet is the most reliable. Many Macs on Wi-Fi can't be woken from deep sleep. A HomePod or Apple TV on the same network can help, because it answers for a sleeping Mac.</li>
+          <li>The iPhone learns how to wake a Mac the first time it connects, so connect once while the Mac is awake. iOS limits how apps send network broadcasts, so the wake signal goes to the Mac's last known address; if that address changed while it slept, waking can fail.</li>
+        </ul>
+      </details>
+
+      <details id="slow">
+        <summary>The picture is slow or choppy</summary>
+        <ul>
+          <li>Open the stats overlay in a session: it shows frame rate, round-trip time, bitrate and dropped frames, so you can see whether the network is the cause.</li>
+          <li>Use 5 GHz or 6 GHz Wi-Fi, and keep the Mac on Ethernet if you can.</li>
+          <li>Over Tailscale, a direct connection is much faster than a relayed one. On the Mac, run <code>tailscale status</code> in Terminal: "relay" means the devices couldn't connect directly.</li>
+        </ul>
+      </details>
+
+      <p>Still stuck? Visit <a href="support.html">Support</a>.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="mailto:ahmedtoma93@gmail.com">Contact</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 Ahmad Alhasanaltuama. This site uses no cookies, no analytics and no third-party resources.</p>
+    <p>Mac, iPhone, iPad, macOS, HomePod, Apple TV and AirDrop are trademarks of Apple Inc. Tailscale is a trademark of Tailscale Inc. Faravo is not affiliated with or endorsed by these companies.</p>
+  </div>
+</footer>
+</body>
+</html>

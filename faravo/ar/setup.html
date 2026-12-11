@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دليل الإعداد: Faravo</title>
+  <meta name="description" content="إعداد Faravo: ثبّت تطبيق Mac المرافق المجاني، واسمح بتسجيل الشاشة وتسهيلات الاستخدام، واقرن iPhone برمز QR، واستخدمه من أي مكان عبر Tailscale.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101214" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="canonical" href="https://ahmettoma.github.io/privacy-policy/faravo/ar/setup.html">
+  <link rel="alternate" hreflang="en" href="https://ahmettoma.github.io/privacy-policy/faravo/setup.html">
+  <link rel="alternate" hreflang="ar" href="https://ahmettoma.github.io/privacy-policy/faravo/ar/setup.html">
+  <link rel="alternate" hreflang="tr" href="https://ahmettoma.github.io/privacy-policy/faravo/tr/setup.html">
+  <link rel="alternate" hreflang="x-default" href="https://ahmettoma.github.io/privacy-policy/faravo/setup.html">
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect class="mark-bg" width="32" height="32" rx="8"/><rect class="mark-line" x="6" y="8" width="20" height="13" rx="2" fill="none" stroke-width="2"/><path class="mark-line" d="M12 25h8" stroke-width="2" stroke-linecap="round"/><path class="mark-fill" d="M15 12l6 3-2.6.9L17 18.5z"/></svg>
+      <span lang="en" dir="ltr">Faravo</span>
+    </a>
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="index.html#features">الميزات</a></li>
+        <li><a href="index.html#pricing">الأسعار</a></li>
+        <li><a href="setup.html" aria-current="page">الإعداد</a></li>
+        <li><a href="privacy.html">الخصوصية</a></li>
+        <li><a href="terms.html">الشروط</a></li>
+        <li><a href="support.html">الدعم</a></li>
+      </ul>
+    </nav>
+    <nav class="lang-switch" aria-label="اللغة">
+      <ul>
+        <li><a href="../setup.html" lang="en" hreflang="en">English</a></li>
+        <li><a href="setup.html" lang="ar" hreflang="ar" aria-current="true">العربية</a></li>
+        <li><a href="../tr/setup.html" lang="tr" hreflang="tr">Türkçe</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="page-head">
+    <h1>دليل الإعداد</h1>
+    <p>دقيقتان تقريبًا على شبكة Wi-Fi نفسها، وبضع دقائق أخرى لاستخدامه من أي مكان.</p>
+    <nav class="toc" aria-label="في هذه الصفحة">
+      <strong>في هذه الصفحة</strong>
+      <ol>
+        <li><a href="#mac">ثبّت تطبيق Mac المرافق</a></li>
+        <li><a href="#iphone">ثبّت تطبيق iPhone واقرن الجهازين</a></li>
+        <li><a href="#remote">استخدمه من أي مكان عبر Tailscale</a></li>
+        <li><a href="#troubleshooting">حل المشكلات</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <div class="prose">
+    <section id="mac" aria-labelledby="mac-title">
+      <h2 id="mac-title">١. ثبّت تطبيق Mac المرافق</h2>
+      <p>التطبيق المرافق صغير ومجاني ويعمل من شريط القائمة، ويحتاج إلى macOS 13 Ventura أو أحدث.</p>
+      <ol class="steps">
+        <li><strong>نزّله.</strong> احصل على صورة القرص من <a href="https://ahmettoma.github.io/privacy-policy/faravo/download/Faravo.dmg">صفحة التنزيل</a>، وافتحها، ثم اسحب Faravo إلى مجلد التطبيقات.</li>
+        <li><strong>افتحه.</strong> يظهر Faravo في شريط القائمة أعلى الشاشة، وليس له أيقونة في Dock. في المرة الأولى تُفتح نافذة «إعداد Faravo».</li>
+        <li><strong>اسمح بتسجيل الشاشة.</strong> انقر «السماح…» بجوار تسجيل الشاشة وفعّل Faravo في إعدادات النظام. يتيح ذلك لجهاز iPhone رؤية الشاشة وسماع صوت Mac. في macOS 15 وما بعده تُسمّى القائمة «تسجيل الشاشة وصوت النظام». قد يطلب macOS إنهاء التطبيق وإعادة فتحه: اختر «إنهاء وإعادة فتح».</li>
+        <li><strong>اسمح بتسهيلات الاستخدام.</strong> انقر «السماح…» بجوار تسهيلات الاستخدام وفعّل Faravo. يتيح ذلك لجهاز iPhone تحريك المؤشر والنقر والكتابة.</li>
+        <li><strong>اسمح بالوصول إلى الشبكة المحلية</strong> إن سأل macOS، كي يعثر iPhone على Mac.</li>
+      </ol>
+      <p class="note">لا تتيح هذه الأذونات رؤية Mac والتحكم فيه إلا لجهاز iPhone الذي أقرنته أنت. ولا يُرسَل أي شيء إلينا ولا إلى أي خادم.</p>
+    </section>
+
+    <section id="iphone" aria-labelledby="iphone-title">
+      <h2 id="iphone-title">٢. ثبّت تطبيق iPhone واقرن الجهازين</h2>
+      <p>يعمل على iPhone وiPad بنظام iOS 17 أو أحدث.</p>
+      <ol class="steps">
+        <li><strong>ثبّت Faravo</strong> من <a href="https://apps.apple.com/app/id6839948013">App Store</a>.</li>
+        <li><strong>اعرض الرمز على Mac.</strong> انقر أيقونة Faravo في شريط القائمة واختر «إقران iPhone…». يظهر رمز QR يعمل مرة واحدة وتنتهي صلاحيته بعد 10 دقائق أو عند إغلاق النافذة.</li>
+        <li><strong>امسحه.</strong> افتح Faravo على iPhone، والمس «إضافة Mac»، ووجّه الكاميرا نحو الرمز. اسمح باستخدام الكاميرا، واسمح بالشبكة المحلية حين يسأل iOS.</li>
+        <li><strong>أكّد.</strong> المس «إقران». يُحفظ جهاز Mac ويظهر في قائمتك، فالمسه للاتصال.</li>
+      </ol>
+      <p class="note">لا تتوفر كاميرا؟ انقر «نسخ رابط الإقران» على Mac، وأرسل الرابط إلى iPhone (عبر AirDrop أو الملاحظات مثلًا)، ثم الصقه في شاشة «إضافة Mac».</p>
+      <p>لإقران أجهزة Mac أخرى، كرّر هذه الخطوات على كل جهاز. ولإزالة هاتف، افتح قائمة Faravo على Mac واختر «نسيان» بجواره.</p>
+    </section>
+
+    <section id="remote" aria-labelledby="remote-title">
+      <h2 id="remote-title">٣. استخدمه من أي مكان عبر Tailscale</h2>
+      <p>على شبكة Wi-Fi نفسها يعثر التطبيق على جهاز Mac تلقائيًا. وللوصول إليه من شبكة أخرى، استخدم <a href="https://tailscale.com/download">Tailscale</a>، وهو تطبيق مجاني يضع أجهزتك على شبكة خاصة بها. لا حاجة إلى إعادة توجيه المنافذ ولا إلى تغيير أي شيء في الموجّه.</p>
+      <ol class="steps">
+        <li><strong>ثبّت Tailscale على Mac وعلى iPhone.</strong></li>
+        <li><strong>سجّل الدخول إلى الشبكة نفسها (tailnet) على الجهازين</strong> بحساب Tailscale نفسه.</li>
+        <li><strong>اعرف عنوان Mac في Tailscale.</strong> من قائمة Tailscale على Mac، سجّل عنوانه الذي يبدأ بـ <code dir="ltr">100.</code> أو اسمه في MagicDNS، مثل <code dir="ltr">my-mac.example.ts.net</code>.</li>
+        <li><strong>أضف جهاز Mac في Faravo</strong> بذلك العنوان أو اسم MagicDNS.</li>
+      </ol>
+      <p class="note">نصيحة: إن كان Tailscale يعمل على Mac أثناء الإقران، فإن رمز الإقران يتضمّن عنوان Mac في Tailscale، فيعمل جهاز Mac المحفوظ خارج المنزل دون أي خطوة إضافية.</p>
+      <p>يبقى اتصالك مشفّرًا بين الطرفين بواسطة Faravo نفسه، فوق تشفير Tailscale. ويبقى Mac مستيقظًا ما دمت متصلًا. وللوصول إليه بعد أن ينام، راجع <a href="#wake">إيقاظ Mac</a>.</p>
+    </section>
+
+    <section id="troubleshooting" aria-labelledby="trouble-title">
+      <h2 id="trouble-title">٤. حل المشكلات</h2>
+
+      <details id="local-network">
+        <summary>لا يعثر iPhone على جهاز Mac</summary>
+        <ul>
+          <li>فعّل الشبكة المحلية لتطبيق Faravo: افتح «الإعدادات» على iPhone، ثم «الخصوصية والأمن»، ثم «الشبكة المحلية». إن ظهرت رسالة «يتعذّر البحث في الشبكة المحلية» فهذا هو السبب.</li>
+          <li>تأكد من أن الجهازين على شبكة Wi-Fi نفسها. شبكات الضيوف والشبكات التي تعزل الأجهزة عن بعضها (وهي شائعة في الفنادق والمكاتب) تمنع الأجهزة من رؤية بعضها. استخدم Tailscale في هذه الحالة.</li>
+          <li>تأكد من أن Faravo يعمل على Mac: يجب أن تظهر أيقونته في شريط القائمة. ولتشغيله مع بدء تشغيل Mac، أضفه من «إعدادات النظام» ثم «عام» ثم «عناصر تسجيل الدخول».</li>
+          <li>قد يحجب تطبيق VPN غير Tailscale الاتصال المحلي. أوقفه وحاول مجددًا.</li>
+        </ul>
+      </details>
+
+      <details id="firewall">
+        <summary>يظهر Mac لكنه لا يتصل (جدار الحماية)</summary>
+        <ul>
+          <li>افتح «إعدادات النظام»، ثم «الشبكة»، ثم «جدار الحماية». إن كان مفعّلًا، فانقر «خيارات…» وتأكد من أن Faravo مضبوط على «السماح بالاتصالات الواردة»، وأن «حظر كل الاتصالات الواردة» غير مفعّل.</li>
+          <li>يستخدم Faravo المنفذ 47470 لبروتوكولَي TCP وUDP حين يكون متاحًا. إن كنت تستخدم تطبيق جدار حماية آخر، فاسمح لـ Faravo في الاتجاهين.</li>
+        </ul>
+      </details>
+
+      <details id="permissions">
+        <summary>الشاشة سوداء، أو توقف النقر والكتابة بعد تحديث</summary>
+        <p>يعيد macOS أحيانًا ضبط إذنَي تسجيل الشاشة وتسهيلات الاستخدام بعد تحديث النظام أو التطبيق، حتى لو بدا المفتاح مفعّلًا.</p>
+        <ol>
+          <li>افتح «إعدادات النظام»، ثم «الخصوصية والأمن».</li>
+          <li>في «تسجيل الشاشة وصوت النظام» (أو «تسجيل الشاشة» في macOS 13 و14)، حدّد Faravo وأزله بزر الطرح. وافعل الشيء نفسه في «تسهيلات الاستخدام».</li>
+          <li>أنهِ Faravo من قائمته ثم افتحه مجددًا، واسمح بالإذنين حين يطلبهما.</li>
+        </ol>
+      </details>
+
+      <details id="wake">
+        <summary>لا ينجح إيقاظ Mac (Wake-on-LAN)</summary>
+        <ul>
+          <li>لا يعمل الإيقاظ إلا على الشبكة المحلية نفسها التي عليها Mac. فعبر Tailscale يكون Mac النائم غير متصل ولا يمكن الوصول إليه.</li>
+          <li>فعّل «التنبيه للوصول إلى الشبكة» على Mac: من «إعدادات النظام» ثم «الطاقة» (أو «البطارية» ثم «خيارات» في الحواسيب المحمولة).</li>
+          <li>الاتصال السلكي عبر Ethernet هو الأكثر موثوقية، فكثير من أجهزة Mac المتصلة بشبكة Wi-Fi لا يمكن إيقاظها من السكون العميق. ويساعد وجود HomePod أو Apple TV على الشبكة نفسها لأنه يرد نيابةً عن Mac النائم.</li>
+          <li>يتعلّم iPhone طريقة إيقاظ Mac في أول اتصال، لذا اتصل مرة واحدة وجهاز Mac مستيقظ. ولأن iOS يقيّد إرسال التطبيقات للبث على الشبكة، تُرسَل إشارة الإيقاظ إلى آخر عنوان معروف لجهاز Mac؛ وإن تغيّر هذا العنوان أثناء نومه فقد يفشل الإيقاظ.</li>
+        </ul>
+      </details>
+
+      <details id="slow">
+        <summary>الصورة بطيئة أو متقطّعة</summary>
+        <ul>
+          <li>افتح لوحة الإحصاءات أثناء الجلسة: تعرض معدّل الإطارات وزمن الذهاب والإياب ومعدّل البت والإطارات المفقودة، فترى هل الشبكة هي السبب.</li>
+          <li>استخدم شبكة Wi-Fi بتردد 5 أو 6 غيغاهرتز، ووصّل Mac بكابل Ethernet إن أمكن.</li>
+          <li>عبر Tailscale، الاتصال المباشر أسرع بكثير من الاتصال عبر وسيط. شغّل <code dir="ltr">tailscale status</code> في Terminal على Mac: كلمة «relay» تعني أن الجهازين لم يتمكنا من الاتصال مباشرةً.</li>
+        </ul>
+      </details>
+
+      <p>ما زلت تواجه مشكلة؟ زر صفحة <a href="support.html">الدعم</a>.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="روابط التذييل">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="privacy.html">الخصوصية</a></li>
+        <li><a href="support.html">الدعم</a></li>
+        <li><a href="terms.html">الشروط</a></li>
+        <li><a href="mailto:ahmedtoma93@gmail.com">تواصل معنا</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 Ahmad Alhasanaltuama. لا يستخدم هذا الموقع ملفات تعريف الارتباط ولا أدوات التحليل ولا أي موارد من جهات خارجية.</p>
+    <p>‏Mac وiPhone وiPad وmacOS وHomePod وApple TV وAirDrop علامات تجارية لشركة Apple Inc.، وTailscale علامة تجارية لشركة Tailscale Inc. لا يرتبط Faravo بهذه الشركات ولا تؤيّده.</p>
+  </div>
+</footer>
+</body>
+</html>
